@@ -1,0 +1,149 @@
+{
+  "project_details": {
+    "name": "Gönül Otomotiv Honda Service",
+    "type": "landing_page",
+    "language": "tr",
+    "theme": "light",
+    "archetype": "4 (Swiss & High-Contrast)"
+  },
+  "design_system": {
+    "colors": {
+      "background": {
+        "primary": "#FFFFFF",
+        "secondary": "#FAFAFA",
+        "tertiary": "#F1F3F5"
+      },
+      "text": {
+        "primary": "#0A0A0A",
+        "secondary": "#495057",
+        "muted": "#868E96",
+        "inverse": "#FFFFFF"
+      },
+      "accent": {
+        "brand": "#CC0000",
+        "hover": "#A30000"
+      },
+      "border": {
+        "default": "#E5E5E5",
+        "hover": "#CC0000"
+      }
+    },
+    "typography": {
+      "fonts": {
+        "heading": "'Outfit', sans-serif",
+        "body": "'Manrope', sans-serif",
+        "mono": "'IBM Plex Mono', monospace"
+      },
+      "scales": {
+        "h1": "text-5xl md:text-6xl lg:text-7xl font-light tracking-tighter uppercase",
+        "h2": "text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "h4": "text-xl font-semibold",
+        "body": "text-base leading-relaxed text-[#495057]",
+        "overline": "text-xs font-bold tracking-[0.2em] uppercase text-[#CC0000]"
+      }
+    },
+    "spacing_and_layout": {
+      "container": "max-w-7xl mx-auto px-6 md:px-12",
+      "section_padding": "py-24 md:py-32",
+      "grid": "Bento Grid (Tetris Mode A) - wide gaps (gap-6 to gap-8)",
+      "radius": "rounded-none",
+      "alignment": "Strict left-alignment. No center-aligned text."
+    },
+    "interactions": {
+      "hover": "Subtle scale (scale-[1.02]), border color change to #CC0000.",
+      "scroll": "Lenis smooth scroll is MANDATORY.",
+      "transitions": "transition-all duration-500 ease-out"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "1.5px stroke width, geometric. ArrowUpRight for CTA links."
+    }
+  },
+  "page_sections": [
+    {
+      "name": "Header",
+      "layout": "Fixed, sticky top-0, z-50, backdrop-blur-xl bg-white/80, 1px bottom border border-[#E5E5E5]",
+      "content": "Logo left, nav links right. No hamburger on desktop.",
+      "testing": "Add data-testid to nav links"
+    },
+    {
+      "name": "Hero",
+      "layout": "grid-cols-1 md:grid-cols-12 gap-8 items-center min-h-[90vh]",
+      "content": "Massive typography (GÖNÜL OTOMOTİV). Honda Red accent dot. Asymmetrical image placement on the right.",
+      "media_requirements": "Use hero image from media list."
+    },
+    {
+      "name": "Services (Hizmetlerimiz)",
+      "layout": "Bento Grid: grid-cols-1 md:grid-cols-12 gap-4 or gap-6",
+      "cards": [
+        {"title": "Periyodik Bakım", "span": "col-span-12 md:col-span-8 row-span-2"},
+        {"title": "Motor Tamiri", "span": "col-span-12 md:col-span-4 row-span-1"},
+        {"title": "Kaporta & Boya", "span": "col-span-12 md:col-span-4 row-span-1"},
+        {"title": "Yedek Parça", "span": "col-span-12 md:col-span-6 row-span-1"},
+        {"title": "Diagnostik", "span": "col-span-12 md:col-span-6 row-span-1"}
+      ],
+      "style": "Cards have white bg, 1px border. Hovering changes border to #CC0000. Images zoom inside container."
+    },
+    {
+      "name": "About (Hakkımızda)",
+      "layout": "grid-cols-1 md:grid-cols-2 gap-16 items-center",
+      "content": "Story of the service center. Huge typography. 'Ustalıktan Gelen Güven'.",
+      "style": "Image is grayscale, turns colored on hover."
+    },
+    {
+      "name": "Contact (İletişim)",
+      "layout": "bg-[#0A0A0A] text-white py-24",
+      "content": "Address, Phone, Hours, Map Placeholder. NO APPOINTMENT FORM.",
+      "style": "Dark background to contrast with the light theme. Massive footer text."
+    }
+  ],
+  "media_assets": [
+    {
+      "category": "hero",
+      "url": "https://images.unsplash.com/photo-1775962218264-1d9dff668671?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwzfHxob25kYSUyMGNhciUyMHNlcnZpY2UlMjBtZWNoYW5pYyUyMHByZW1pdW18ZW58MHx8fHwxNzc4MDY1MTc2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Hands gripping a Honda steering wheel inside a car, premium feel.",
+      "placement": "Hero section main visual"
+    },
+    {
+      "category": "service_periyodik",
+      "url": "https://images.pexels.com/photos/5276374/pexels-photo-5276374.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "A mechanic works under a lifted car.",
+      "placement": "Main large Bento card for Periyodik Bakım"
+    },
+    {
+      "category": "service_motor",
+      "url": "https://images.unsplash.com/photo-1646527825109-76a811515a91?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHw0fHxob25kYSUyMGNhciUyMHNlcnZpY2UlMjBtZWNoYW5pYyUyMHByZW1pdW18ZW58MHx8fHwxNzc4MDY1MTc2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Close up of car with hood open.",
+      "placement": "Motor Tamiri Bento card"
+    },
+    {
+      "category": "service_diagnostik",
+      "url": "https://images.unsplash.com/photo-1770656505767-32ed52b1a8ca?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwzfHxjYXIlMjBtZWNoYW5pYyUyMHdvcmtpbmd8ZW58MHx8fHwxNzc4MDY1MTkzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Mechanic using screwdriver/tools on engine.",
+      "placement": "Diagnostik or Yedek Parça card"
+    },
+    {
+      "category": "about",
+      "url": "https://images.pexels.com/photos/8478222/pexels-photo-8478222.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Mechanic in blue coveralls working on a car engine outdoors, focused on repair.",
+      "placement": "About us section side image"
+    },
+    {
+      "category": "misc_headlight",
+      "url": "https://images.unsplash.com/photo-1561648179-15236abfd4b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxob25kYSUyMGNhciUyMHNlcnZpY2UlMjBtZWNoYW5pYyUyMHByZW1pdW18ZW58MHx8fHwxNzc4MDY1MTc2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Vehicle headlight close up.",
+      "placement": "Kaporta & Boya card"
+    }
+  ],
+  "agent_instructions": [
+    "Strictly follow the color palette. DO NOT USE GRADIENTS. We are aiming for a Swiss Brutalist, extremely premium, clean feel. Only solid colors and crisp 1px borders.",
+    "Implement Lenis smooth scrolling for a premium feel.",
+    "Use pure HTML + Tailwind CSS for layouts. Avoid heavy UI components unless necessary, as we need custom overlapping and bento grid asymmetry.",
+    "Import 'Outfit' and 'Manrope' from Google Fonts in your index.css file.",
+    "All interactive elements MUST include a data-testid attribute.",
+    "DO NOT build an appointment form. The Contact section should only list address, phone, hours, and a placeholder map block.",
+    "Ensure all text is in Turkish. Use appropriate, professional copy for the automotive service industry.",
+    "Use Honda Red (#CC0000) only as an accent to draw attention, avoiding overuse to maintain the premium look."
+  ]
+}
